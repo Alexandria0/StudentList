@@ -2,7 +2,6 @@ import java.util.ArrayList;
 import java.util.Iterator;
 
 public class StudentManager {
-    // acesta clasa va gestiona lista de studenti
     private ArrayList<Student> students;
 
     public StudentManager(){
